@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Flashcard Study App</h1>
+            <div class="file-upload">
+                <input type="file" id="csv-file-input" accept=".csv" style="display: none;">
+                <button id="upload-btn" class="btn btn-upload">Import CSV File</button>
+                <span id="file-status"></span>
+            </div>
+            <div class="stats">
+                <span id="card-counter">Card 1 of 10</span>
+                <span id="score">Score: 0/0</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="card-front">
+                        <div class="card-content">
+                            <p id="question-text">Click to start studying!</p>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <div class="card-content">
+                            <p id="answer-text">Answer will appear here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="flip-btn" class="btn btn-primary">Flip Card</button>
+                <div class="answer-buttons" id="answer-buttons" style="display: none;">
+                    <button id="wrong-btn" class="btn btn-wrong">Wrong</button>
+                    <button id="correct-btn" class="btn btn-correct">Correct</button>
+                </div>
+                <button id="next-btn" class="btn btn-secondary" style="display: none;">Next Card</button>
+            </div>
+
+            <div class="deck-controls">
+                <button id="restart-btn" class="btn btn-outline">Restart Deck</button>
+                <button id="shuffle-btn" class="btn btn-outline">Shuffle</button>
+            </div>
+        </main>
+
+        <div class="results" id="results" style="display: none;">
+            <h2>Study Session Complete!</h2>
+            <p id="final-score">Your Score: 0/0</p>
+            <button id="study-again-btn" class="btn btn-primary">Study Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
